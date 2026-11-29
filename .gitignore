@@ -1,0 +1,13 @@
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+
+# H&M 대회 데이터는 재배포 금지. scripts/prepare_data.py로 각자 받는다.
+data/
+
+# Codyssey 과제 원문
+A1-1.pdf
+
+# 개인 작업 계획서
+implementation_plan.md
