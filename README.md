@@ -115,17 +115,18 @@ jupyter notebook
 ### DataAnalyzer 주요 메서드
 
 분석 로직은 `src/pipeline.py`의 `DataAnalyzer` 클래스에 모여 있고, 노트북은 아래 순서로 메서드를 호출합니다.
+IQR 배수, RFM 점수 단계 수, "높은 점수" 기준 같은 주요 기준값은 메서드 인자로 바꿀 수 있습니다. 인자별 설명은 각 메서드의 docstring에 있습니다.
 
-| 메서드 | 역할 | 주요 인자 |
-|---|---|---|
-| `load_data()` | 거래와 상품 정보를 `article_id`로 합쳐 `self.df`에, 상품 이미지를 `self.images`(상품 수, 높이, 너비, 3) 배열에 불러옴 | `image_step`: 이미지를 `arr[::step, ::step]`으로 줄이는 간격 (기본 10) |
-| `handle_missing_values()` | 원본이 빈칸 대신 넣은 값(`-1`, `"Unknown"`)을 결측치로 바꾸고, 그룹별 통계로 채운 뒤 열별 처리 전후 결측치 수를 반환 | `columns`: 채울 열, `group_col`: 그룹 기준 열, `strategy`: `"mode"`/`"mean"`/`"median"`, `missing_markers`: 결측치로 볼 값 |
-| `detect_outliers()` | IQR 방식으로 이상치 행을 찾아 반환하고, 선택한 방식으로 처리 | `column`: 대상 열, `threshold`: IQR 배수 (기본 1.5), `action`: `"clip"`(경계값으로 맞춤)/`"remove"`(제거)/`None`(찾기만) |
-| `add_image_features()` | 이미지 배열에서 상품별 밝기 평균(`image_mean`)과 표준편차(`image_std`)를 반복문 없이 계산해 열로 추가 | |
-| `add_text_features()` | 문자열 열의 글자 수를 `{column}_length` 열로 추가 | `column`: 대상 열 (기본 `prod_name`) |
-| `summary_statistics()` | 평균, 중앙값, 표준편차, 사분위수(Q1, Q3)와 상관행렬 계산 | `columns`: 대상 열, `group_col`: 주면 그룹별 평균으로 줄인 뒤 계산 (예: 상품 단위), `method`: 상관계수 종류 |
-| `calculate_rfm()` | 고객별 Recency, Frequency, Monetary와 1~n점 점수를 계산해 `self.rfm`에 저장 | `customer_col`, `date_col`, `amount_col`: 고객·날짜·금액 열, `n_scores`: 점수 단계 수 (기본 4), `reference_date`: 기준일 (기본 마지막 거래일) |
-| `segment_customers()` | RFM 점수로 고객을 세그먼트로 나눠 `self.rfm["segment"]`에 저장하고 세그먼트별 요약표 반환 | `high_score`: 이 점수 이상을 "높다"로 봄 (기본 3) |
+| 메서드 | 역할 |
+|---|---|
+| `load_data()` | 거래·상품 정보와 상품 이미지 불러오기 |
+| `handle_missing_values()` | 숨은 결측치를 찾아 그룹별 통계로 채우기 |
+| `detect_outliers()` | IQR로 이상치 찾고 처리 |
+| `add_image_features()` | 이미지 밝기 평균·표준편차 피처 추가 |
+| `add_text_features()` | 상품명 글자 수 피처 추가 |
+| `summary_statistics()` | 요약 통계와 상관행렬 계산 |
+| `calculate_rfm()` | 고객별 RFM 값과 점수 계산 |
+| `segment_customers()` | RFM 점수로 고객 세그먼트 분류 |
 
 ## 분석 과정과 결과
 
