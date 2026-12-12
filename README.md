@@ -220,7 +220,7 @@ IQR 배수, RFM 점수 단계 수, "높은 점수" 기준 같은 주요 기준�
 - VIP의 1인당 평균 구매액(0.139)은 Churned(0.035)의 약 4배입니다.
 - VIP와 Loyal을 합치면 고객 23.7%가 매출 42.2%를 냅니다.
 - VIP는 보통 26일 만에 다시 구매하고, 구매 간격의 75%가 52일 이내입니다. 그런데 마지막 구매 후 52일이 지난 VIP가 178명(전체 매출의 8.8%)입니다.
-- 출처: 노트북 "고객 세그먼트 분류"의 [요약표](https://nbviewer.org/github/bllancck/A1-1.ecommerce-multimodal-analytics/blob/main/notebooks/analysis_report.ipynb#%EA%B3%A0%EA%B0%9D-%EC%84%B8%EA%B7%B8%EB%A8%BC%ED%8A%B8-%EB%B6%84%EB%A5%98), [세그먼트별 고객 수·매출 비중 막대그래프](docs/images/bar_segment.png), [VIP 구매 간격 계산](https://nbviewer.org/github/bllancck/A1-1.ecommerce-multimodal-analytics/blob/main/notebooks/analysis_report.ipynb#VIP-%EA%B5%AC%EB%A7%A4-%EA%B0%84%EA%B2%A9)
+- 출처: 노트북 "고객 세그먼트 분류"의 [요약표](https://nbviewer.org/github/bllancck/A1-1.ecommerce-multimodal-analytics/blob/ac73791bd09c1c96c007a8d0f6f51229d26e50a4/notebooks/analysis_report.ipynb#%EA%B3%A0%EA%B0%9D-%EC%84%B8%EA%B7%B8%EB%A8%BC%ED%8A%B8-%EB%B6%84%EB%A5%98), [세그먼트별 고객 수·매출 비중 막대그래프](docs/images/bar_segment.png), [VIP 구매 간격 계산](https://nbviewer.org/github/bllancck/A1-1.ecommerce-multimodal-analytics/blob/ac73791bd09c1c96c007a8d0f6f51229d26e50a4/notebooks/analysis_report.ipynb#VIP-%EA%B5%AC%EB%A7%A4-%EA%B0%84%EA%B2%A9)
 
 ![세그먼트별 고객 수와 매출 비중 막대그래프](docs/images/bar_segment.png)
 
@@ -239,7 +239,7 @@ IQR 배수, RFM 점수 단계 수, "높은 점수" 기준 같은 주요 기준�
 - At Risk 531명(10.6%)은 1인당 평균 구매액이 0.090으로 VIP 다음으로 높습니다(Loyal 0.065의 약 1.4배).
 - 그런데 마지막 구매가 평균 115.6일 전입니다.
 - 이 그룹이 매출의 17.4%를 차지합니다.
-- 출처: 노트북 "고객 세그먼트 분류"의 [요약표](https://nbviewer.org/github/bllancck/A1-1.ecommerce-multimodal-analytics/blob/main/notebooks/analysis_report.ipynb#%EA%B3%A0%EA%B0%9D-%EC%84%B8%EA%B7%B8%EB%A8%BC%ED%8A%B8-%EB%B6%84%EB%A5%98)
+- 출처: 노트북 "고객 세그먼트 분류"의 [요약표](https://nbviewer.org/github/bllancck/A1-1.ecommerce-multimodal-analytics/blob/ac73791bd09c1c96c007a8d0f6f51229d26e50a4/notebooks/analysis_report.ipynb#%EA%B3%A0%EA%B0%9D-%EC%84%B8%EA%B7%B8%EB%A8%BC%ED%8A%B8-%EB%B6%84%EB%A5%98)
 
 **(실행)**
 
@@ -247,7 +247,7 @@ IQR 배수, RFM 점수 단계 수, "높은 점수" 기준 같은 주요 기준�
 - **방법**: 과거에 산 상품군을 바탕으로 다음 시즌 신상품을 개인화해 안내하고, 재방문 혜택을 제공합니다.
 - **기대 효과**: 이미 두 번 이상 산 고객을 다시 데려와, 매출의 17.4%를 냈던 그룹이 Churned처럼 완전히 끊기는 것을 막습니다.
 
-**(검증)** 수영복 거래가 6월 927건에서 8월 336건으로 줄어든 것을 보면(노트북 "시각화"의 [상품군별 월 거래 수 표](https://nbviewer.org/github/bllancck/A1-1.ecommerce-multimodal-analytics/blob/main/notebooks/analysis_report.ipynb#%EB%9D%BC%EC%9D%B8%EC%B0%A8%ED%8A%B8:-%EC%9B%94%EB%B3%84-%EB%A7%A4%EC%B6%9C-%EC%B6%94%EC%9D%B4)), At Risk 중 일부는 이탈한 것이 아니라 여름 상품을 사고 시즌이 끝나 쉬는 고객일 수 있으므로, 가을·겨울 구매 데이터로 실제 재방문 여부를 확인해야 합니다.
+**(검증)** 수영복 거래가 6월 927건에서 8월 336건으로 줄어든 것을 보면(노트북 "시각화"의 [상품군별 월 거래 수 표](https://nbviewer.org/github/bllancck/A1-1.ecommerce-multimodal-analytics/blob/ac73791bd09c1c96c007a8d0f6f51229d26e50a4/notebooks/analysis_report.ipynb#%EB%9D%BC%EC%9D%B8%EC%B0%A8%ED%8A%B8:-%EC%9B%94%EB%B3%84-%EB%A7%A4%EC%B6%9C-%EC%B6%94%EC%9D%B4)), At Risk 중 일부는 이탈한 것이 아니라 여름 상품을 사고 시즌이 끝나 쉬는 고객일 수 있으므로, 가을·겨울 구매 데이터로 실제 재방문 여부를 확인해야 합니다.
 
 ### 인사이트 3. 한 번만 산 고객이 65.7%, 두 번째 구매가 핵심이다
 
@@ -256,7 +256,8 @@ IQR 배수, RFM 점수 단계 수, "높은 점수" 기준 같은 주요 기준�
 - 고객 5,000명 중 3,283명(65.7%)이 하루만 구매했습니다.
 - 그중 최근에 구매한 New가 1,320명(전체 고객의 26.4%)입니다.
 - 재구매한 Loyal의 1인당 평균 구매액(0.065)은 New(0.031)의 약 2.1배입니다.
-- 출처: 노트북 "RFM 계산"의 [점수별 고객 수](https://nbviewer.org/github/bllancck/A1-1.ecommerce-multimodal-analytics/blob/main/notebooks/analysis_report.ipynb#RFM-%EA%B3%84%EC%82%B0), 노트북 "고객 세그먼트 분류"의 [요약표](https://nbviewer.org/github/bllancck/A1-1.ecommerce-multimodal-analytics/blob/main/notebooks/analysis_report.ipynb#%EA%B3%A0%EA%B0%9D-%EC%84%B8%EA%B7%B8%EB%A8%BC%ED%8A%B8-%EB%B6%84%EB%A5%98)
+- 반면 첫 방문 구매액은 Loyal(평균 0.035)과 New(0.031)가 거의 같습니다. 2배 차이는 처음부터 많이 사서가 아니라 대부분 다시 와서 생긴 것입니다.
+- 출처: 노트북 "RFM 계산"의 [점수별 고객 수](https://nbviewer.org/github/bllancck/A1-1.ecommerce-multimodal-analytics/blob/ac73791bd09c1c96c007a8d0f6f51229d26e50a4/notebooks/analysis_report.ipynb#RFM-%EA%B3%84%EC%82%B0), 노트북 "고객 세그먼트 분류"의 [요약표](https://nbviewer.org/github/bllancck/A1-1.ecommerce-multimodal-analytics/blob/ac73791bd09c1c96c007a8d0f6f51229d26e50a4/notebooks/analysis_report.ipynb#%EA%B3%A0%EA%B0%9D-%EC%84%B8%EA%B7%B8%EB%A8%BC%ED%8A%B8-%EB%B6%84%EB%A5%98), [첫 방문 구매액 비교](https://nbviewer.org/github/bllancck/A1-1.ecommerce-multimodal-analytics/blob/ac73791bd09c1c96c007a8d0f6f51229d26e50a4/notebooks/analysis_report.ipynb#%EC%B2%AB-%EB%B0%A9%EB%AC%B8-%EA%B5%AC%EB%A7%A4%EC%95%A1)
 
 **(실행)**
 
@@ -264,4 +265,4 @@ IQR 배수, RFM 점수 단계 수, "높은 점수" 기준 같은 주요 기준�
 - **방법**: 첫 구매 상품과 어울리는 상품을 추천하고, 정해진 기간 안에 두 번째로 구매하면 혜택을 줍니다.
 - **기대 효과**: New가 Churned로 넘어가기 전에 두 번째 구매를 끌어내 재구매 고객(Loyal)을 늘립니다.
 
-**(검증)** Loyal의 구매액이 New의 약 2배인 것은 관찰된 차이일 뿐이라, 원래 많이 사는 고객이 재구매도 한 것이라면 두 번째 구매를 유도해도 1인당 구매액은 늘지 않을 수 있습니다.
+**(검증)** 첫 방문 구매액이 비슷해도 옷이 더 필요한 고객이 다시 온 것일 수 있으므로, 두 번째 구매를 유도했을 때 실제로 구매액이 늘어나는지는 혜택을 주지 않은 비교군과 비교해 확인해야 합니다.
